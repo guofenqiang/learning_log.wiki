@@ -1,0 +1,20 @@
+Welcome to the learning_log wiki!
+lib:
+Django
+asgiref
+dj-static
+django-bootstrap3
+django-markdown-deux
+django-mdeditor
+importlib-metadata
+markdown2
+pip
+pypi
+pytz
+setuptools
+sqlparse
+static3
+tornado
+torndb
+typing-extensions
+zipp
